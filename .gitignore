@@ -1,0 +1,25 @@
+# Large dataset files
+src/datasets/*.json
+src/datasets/*.csv
+src/datasets/*.parquet
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
